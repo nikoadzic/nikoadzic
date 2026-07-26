@@ -4,8 +4,6 @@
   Innsbruck, Austria
 </p>
 
----
-
 ### 🧑‍💻 About
 
 Computer science student at the University of Innsbruck, graduating 2026. I love
